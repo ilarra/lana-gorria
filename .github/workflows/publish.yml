@@ -1,0 +1,46 @@
+# Puts the page on GitHub Pages and refreshes the results. Needs a GitHub repository
+# with Settings > Pages > Source set to "GitHub Actions".
+name: Publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 9-21 * * 6,0' # hourly through match days
+    - cron: '17 7 * * 1-5' # once on weekdays, for new kick-off times
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run update
+      # A commit when results change also stops GitHub pausing the schedule after 60 quiet days.
+      - name: Save new results
+        run: |
+          mkdir -p data
+          jq 'del(.updated)' public/data.json > data/latest.json
+          git add data/latest.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update results'
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: pages
+        uses: actions/deploy-pages@v4
