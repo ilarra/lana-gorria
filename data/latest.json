@@ -1,0 +1,613 @@
+{
+  "group": "Grupo Z",
+  "source": "https://www.gieskubaloia.eus/es/competicion/resultados-clasificaciones/?temporada=29&referencia=234&categoria=326&grupo=3",
+  "teams": [
+    {
+      "id": "LANA GORRIA ALOÑA MENDI K.E.",
+      "name": "Lana Gorria",
+      "us": true,
+      "table": {
+        "team": "LANA GORRIA ALOÑA MENDI K.E.",
+        "position": 1,
+        "points": 2,
+        "played": 1,
+        "won": 1,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 32,
+        "goalsAgainst": 17
+      },
+      "strength": 9.45,
+      "spread": 3.05,
+      "outlook": {
+        "points": 10.5,
+        "places": [
+          0.139,
+          0.328,
+          0.364,
+          0.139,
+          0.024,
+          0.005,
+          0.001,
+          0
+        ]
+      },
+      "previous": {
+        "group": "Grupo B",
+        "position": 3,
+        "of": 10,
+        "won": 7,
+        "drawn": 1,
+        "lost": 1,
+        "scored": 24.7,
+        "conceded": 19.3
+      }
+    },
+    {
+      "id": "HERNANI AKOLA E.T.",
+      "name": "Hernani",
+      "us": false,
+      "table": {
+        "team": "HERNANI AKOLA E.T.",
+        "position": 2,
+        "points": 2,
+        "played": 1,
+        "won": 1,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 22,
+        "goalsAgainst": 11
+      },
+      "strength": 14.27,
+      "spread": 3.05,
+      "outlook": {
+        "points": 12.7,
+        "places": [
+          0.682,
+          0.22,
+          0.08,
+          0.017,
+          0.001,
+          0,
+          0,
+          0
+        ]
+      },
+      "previous": {
+        "group": "Grupo B",
+        "position": 1,
+        "of": 10,
+        "won": 8,
+        "drawn": 0,
+        "lost": 1,
+        "scored": 29.9,
+        "conceded": 17.7
+      }
+    },
+    {
+      "id": "ASTIGARRAGAKO MUNDARRO KE",
+      "name": "Mundarro",
+      "us": false,
+      "table": {
+        "team": "ASTIGARRAGAKO MUNDARRO KE",
+        "position": 3,
+        "points": 2,
+        "played": 1,
+        "won": 1,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 19,
+        "goalsAgainst": 17
+      },
+      "strength": 2.36,
+      "spread": 3.12,
+      "outlook": {
+        "points": 4.9,
+        "places": [
+          0.001,
+          0.006,
+          0.024,
+          0.094,
+          0.307,
+          0.332,
+          0.21,
+          0.026
+        ]
+      },
+      "previous": {
+        "group": "Grupo A",
+        "position": 1,
+        "of": 10,
+        "won": 7,
+        "drawn": 1,
+        "lost": 1,
+        "scored": 23.7,
+        "conceded": 16.3
+      }
+    },
+    {
+      "id": "BQD BIDAIAK PULPO EK",
+      "name": "Pulpo BQD",
+      "us": false,
+      "table": {
+        "team": "BQD BIDAIAK PULPO EK",
+        "position": 4,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0
+      },
+      "strength": 11.32,
+      "spread": 3.16,
+      "outlook": {
+        "points": 10.7,
+        "places": [
+          0.16,
+          0.371,
+          0.327,
+          0.125,
+          0.014,
+          0.002,
+          0.001,
+          0
+        ]
+      },
+      "previous": {
+        "group": "Grupo B",
+        "position": 2,
+        "of": 10,
+        "won": 8,
+        "drawn": 0,
+        "lost": 1,
+        "scored": 26.3,
+        "conceded": 18.1
+      }
+    },
+    {
+      "id": "BOGA BOGA SINERGIA ORIO ERAGIN",
+      "name": "Orio",
+      "us": false,
+      "table": {
+        "team": "BOGA BOGA SINERGIA ORIO ERAGIN",
+        "position": 5,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0
+      },
+      "strength": 6.81,
+      "spread": 3.16,
+      "outlook": {
+        "points": 8,
+        "places": [
+          0.017,
+          0.073,
+          0.186,
+          0.496,
+          0.134,
+          0.06,
+          0.026,
+          0.008
+        ]
+      },
+      "previous": {
+        "group": "Grupo B",
+        "position": 4,
+        "of": 10,
+        "won": 6,
+        "drawn": 0,
+        "lost": 3,
+        "scored": 20,
+        "conceded": 16.9
+      }
+    },
+    {
+      "id": "GALDONA BURDINDEGIA PULPO EK",
+      "name": "Pulpo Galdona",
+      "us": false,
+      "table": {
+        "team": "GALDONA BURDINDEGIA PULPO EK",
+        "position": 6,
+        "points": 0,
+        "played": 1,
+        "won": 0,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": 17,
+        "goalsAgainst": 19
+      },
+      "strength": -1.57,
+      "spread": 3.12,
+      "outlook": {
+        "points": 1.3,
+        "places": [
+          0,
+          0,
+          0.001,
+          0.003,
+          0.017,
+          0.07,
+          0.233,
+          0.676
+        ]
+      },
+      "previous": {
+        "group": "Grupo A",
+        "position": 2,
+        "of": 10,
+        "won": 5,
+        "drawn": 2,
+        "lost": 2,
+        "scored": 20,
+        "conceded": 17.6
+      }
+    },
+    {
+      "id": "EIBAR ESKUBALOIA A",
+      "name": "Eibar A",
+      "us": false,
+      "table": {
+        "team": "EIBAR ESKUBALOIA A",
+        "position": 7,
+        "points": 0,
+        "played": 1,
+        "won": 0,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": 11,
+        "goalsAgainst": 22
+      },
+      "strength": 1.72,
+      "spread": 3.05,
+      "outlook": {
+        "points": 4.9,
+        "places": [
+          0,
+          0.003,
+          0.016,
+          0.103,
+          0.378,
+          0.287,
+          0.155,
+          0.057
+        ]
+      },
+      "previous": {
+        "group": "Grupo A",
+        "position": 4,
+        "of": 10,
+        "won": 5,
+        "drawn": 2,
+        "lost": 2,
+        "scored": 17.8,
+        "conceded": 11.9
+      }
+    },
+    {
+      "id": "ASTIGARRAGA GYS SPORT ELGOIBAR",
+      "name": "Elgoibar",
+      "us": false,
+      "table": {
+        "team": "ASTIGARRAGA GYS SPORT ELGOIBAR",
+        "position": 8,
+        "points": 0,
+        "played": 1,
+        "won": 0,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": 17,
+        "goalsAgainst": 32
+      },
+      "strength": -0.04,
+      "spread": 3.05,
+      "outlook": {
+        "points": 3.2,
+        "places": [
+          0,
+          0,
+          0.001,
+          0.023,
+          0.126,
+          0.243,
+          0.374,
+          0.233
+        ]
+      },
+      "previous": {
+        "group": "Grupo A",
+        "position": 3,
+        "of": 10,
+        "won": 6,
+        "drawn": 0,
+        "lost": 3,
+        "scored": 22.8,
+        "conceded": 17.4
+      }
+    }
+  ],
+  "matches": [
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 1,
+      "date": "2026-10-10",
+      "dateConfirmed": true,
+      "time": "10:30",
+      "venue": "Zubikoa Kiroldegia (Pista Urdina) (Oñati)",
+      "atHome": true,
+      "opponent": "Larraioz ZKE",
+      "opponentId": "LARRAIOZ ZKE",
+      "played": true,
+      "us": 25,
+      "them": 21
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 2,
+      "date": "2026-10-18",
+      "dateConfirmed": true,
+      "time": "09:45",
+      "venue": "Karela Kiroldegia (Orio)",
+      "atHome": false,
+      "opponent": "Orio",
+      "opponentId": "BOGA BOGA SINERGIA ORIO ERAGIN",
+      "played": true,
+      "us": 22,
+      "them": 17
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 3,
+      "date": "2026-10-25",
+      "dateConfirmed": true,
+      "time": "12:15",
+      "venue": "Zubikoa Kiroldegia (Pista Urdina) (Oñati)",
+      "atHome": true,
+      "opponent": "MBE Trans ZKE",
+      "opponentId": "MBE TRANS EUSKADI GROUP ZKE",
+      "played": true,
+      "us": 28,
+      "them": 17
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 4,
+      "date": "2026-10-31",
+      "dateConfirmed": true,
+      "time": "12:15",
+      "venue": "Lubaki Kiroldegia (Zumaia)",
+      "atHome": false,
+      "opponent": "Pulpo BQD",
+      "opponentId": "BQD BIDAIAK PULPO EK",
+      "played": true,
+      "us": 21,
+      "them": 25
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 5,
+      "date": "2026-11-07",
+      "dateConfirmed": true,
+      "time": "12:00",
+      "venue": "Allurralde Polik. (Andoain)",
+      "atHome": false,
+      "opponent": "Leizaran",
+      "opponentId": "LEIZARAN MC DONALDS ANDOAIN",
+      "played": true,
+      "us": 26,
+      "them": 15
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 6,
+      "date": "2026-11-14",
+      "dateConfirmed": true,
+      "time": "12:30",
+      "venue": "Zubikoa Kiroldegia (Pista Urdina) (Oñati)",
+      "atHome": true,
+      "opponent": "Saieko",
+      "opponentId": "SAIEKO OLATZ IBARRA ILEAPAINDEGIA",
+      "played": true,
+      "us": 25,
+      "them": 21
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 7,
+      "date": "2026-11-21",
+      "dateConfirmed": true,
+      "time": "11:45",
+      "venue": "Pista Polivalente Beraun (Errenteria)",
+      "atHome": false,
+      "opponent": "Ereintza Aguaplast",
+      "opponentId": "EREINTZA AGUAPLAST",
+      "played": true,
+      "us": 26,
+      "them": 26
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 8,
+      "date": "2026-11-29",
+      "dateConfirmed": true,
+      "time": "09:30",
+      "venue": "Zubikoa Kiroldegia (Pista Berdea) (Oñati)",
+      "atHome": true,
+      "opponent": "Hernani",
+      "opponentId": "HERNANI AKOLA E.T.",
+      "played": true,
+      "us": 21,
+      "them": 20
+    },
+    {
+      "group": "Grupo B",
+      "current": false,
+      "round": 9,
+      "date": "2026-12-13",
+      "dateConfirmed": true,
+      "time": "12:15",
+      "venue": "Polideportivo Municipal Bidebieta (Donostia)",
+      "atHome": false,
+      "opponent": "Bera Bera",
+      "opponentId": "BERA BERA",
+      "played": true,
+      "us": 28,
+      "them": 12
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 1,
+      "date": "2026-12-19",
+      "dateConfirmed": true,
+      "time": "10:00",
+      "venue": "Olaizaga Kiroldegia (Elgoibar)",
+      "atHome": false,
+      "opponent": "Elgoibar",
+      "opponentId": "ASTIGARRAGA GYS SPORT ELGOIBAR",
+      "played": true,
+      "us": 32,
+      "them": 17
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 2,
+      "date": "2027-01-17",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": null,
+      "atHome": true,
+      "opponent": "Orio",
+      "opponentId": "BOGA BOGA SINERGIA ORIO ERAGIN",
+      "played": false,
+      "chance": {
+        "win": 0.745,
+        "draw": 0.055,
+        "loss": 0.2
+      },
+      "margin": 4.1
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 3,
+      "date": "2027-01-24",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": null,
+      "atHome": true,
+      "opponent": "Eibar A",
+      "opponentId": "EIBAR ESKUBALOIA A",
+      "played": false,
+      "chance": {
+        "win": 0.933,
+        "draw": 0.02,
+        "loss": 0.047
+      },
+      "margin": 9.2
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 4,
+      "date": "2027-01-31",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": null,
+      "atHome": false,
+      "opponent": "Pulpo Galdona",
+      "opponentId": "GALDONA BURDINDEGIA PULPO EK",
+      "played": false,
+      "chance": {
+        "win": 0.939,
+        "draw": 0.018,
+        "loss": 0.043
+      },
+      "margin": 9.6
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 5,
+      "date": "2027-02-14",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": null,
+      "atHome": true,
+      "opponent": "Pulpo BQD",
+      "opponentId": "BQD BIDAIAK PULPO EK",
+      "played": false,
+      "chance": {
+        "win": 0.434,
+        "draw": 0.073,
+        "loss": 0.493
+      },
+      "margin": -0.4
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 6,
+      "date": "2027-02-21",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": "Polideportivo De Astigarraga (Astigarraga)",
+      "atHome": false,
+      "opponent": "Mundarro",
+      "opponentId": "ASTIGARRAGAKO MUNDARRO KE",
+      "played": false,
+      "chance": {
+        "win": 0.809,
+        "draw": 0.043,
+        "loss": 0.148
+      },
+      "margin": 5.6
+    },
+    {
+      "group": "Grupo Z",
+      "current": true,
+      "round": 7,
+      "date": "2027-02-28",
+      "dateConfirmed": false,
+      "time": null,
+      "venue": null,
+      "atHome": true,
+      "opponent": "Hernani",
+      "opponentId": "HERNANI AKOLA E.T.",
+      "played": false,
+      "chance": {
+        "win": 0.24,
+        "draw": 0.06,
+        "loss": 0.7
+      },
+      "margin": -3.4
+    }
+  ],
+  "crossover": {
+    "ours": "Grupo B",
+    "theirs": "Grupo A",
+    "won": 4,
+    "drawn": 0,
+    "lost": 0
+  },
+  "model": {
+    "homeEdge": 1.5,
+    "checked": 87,
+    "correct": 71,
+    "averageMiss": 4.8
+  }
+}
