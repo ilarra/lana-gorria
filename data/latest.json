@@ -17,17 +17,17 @@
         "goalsFor": 32,
         "goalsAgainst": 17
       },
-      "strength": 9.45,
-      "spread": 3.05,
+      "strength": 9.44,
+      "spread": 3.08,
       "outlook": {
-        "points": 10.5,
+        "points": 10.4,
         "places": [
-          0.139,
-          0.328,
-          0.364,
-          0.139,
-          0.024,
-          0.005,
+          0.136,
+          0.324,
+          0.367,
+          0.142,
+          0.025,
+          0.004,
           0.001,
           0
         ]
@@ -58,14 +58,14 @@
         "goalsFor": 22,
         "goalsAgainst": 11
       },
-      "strength": 14.27,
-      "spread": 3.05,
+      "strength": 14.28,
+      "spread": 3.08,
       "outlook": {
         "points": 12.7,
         "places": [
-          0.682,
-          0.22,
-          0.08,
+          0.683,
+          0.218,
+          0.081,
           0.017,
           0.001,
           0,
@@ -100,17 +100,17 @@
         "goalsAgainst": 17
       },
       "strength": 2.36,
-      "spread": 3.12,
+      "spread": 3.15,
       "outlook": {
         "points": 4.9,
         "places": [
           0.001,
           0.006,
-          0.024,
-          0.094,
-          0.307,
-          0.332,
-          0.21,
+          0.025,
+          0.096,
+          0.31,
+          0.33,
+          0.205,
           0.026
         ]
       },
@@ -140,17 +140,17 @@
         "goalsFor": 0,
         "goalsAgainst": 0
       },
-      "strength": 11.32,
-      "spread": 3.16,
+      "strength": 11.31,
+      "spread": 3.18,
       "outlook": {
         "points": 10.7,
         "places": [
-          0.16,
-          0.371,
-          0.327,
-          0.125,
+          0.162,
+          0.375,
+          0.323,
+          0.122,
           0.014,
-          0.002,
+          0.003,
           0.001,
           0
         ]
@@ -181,18 +181,18 @@
         "goalsFor": 0,
         "goalsAgainst": 0
       },
-      "strength": 6.81,
-      "spread": 3.16,
+      "strength": 6.8,
+      "spread": 3.18,
       "outlook": {
         "points": 8,
         "places": [
           0.017,
-          0.073,
+          0.074,
           0.186,
-          0.496,
-          0.134,
-          0.06,
-          0.026,
+          0.495,
+          0.132,
+          0.061,
+          0.027,
           0.008
         ]
       },
@@ -223,7 +223,7 @@
         "goalsAgainst": 19
       },
       "strength": -1.57,
-      "spread": 3.12,
+      "spread": 3.15,
       "outlook": {
         "points": 1.3,
         "places": [
@@ -231,10 +231,10 @@
           0,
           0.001,
           0.003,
-          0.017,
-          0.07,
-          0.233,
-          0.676
+          0.018,
+          0.071,
+          0.236,
+          0.67
         ]
       },
       "previous": {
@@ -263,19 +263,19 @@
         "goalsFor": 11,
         "goalsAgainst": 22
       },
-      "strength": 1.72,
-      "spread": 3.05,
+      "strength": 1.7,
+      "spread": 3.08,
       "outlook": {
-        "points": 4.9,
+        "points": 4.8,
         "places": [
           0,
           0.003,
-          0.016,
-          0.103,
-          0.378,
-          0.287,
-          0.155,
-          0.057
+          0.017,
+          0.101,
+          0.372,
+          0.288,
+          0.158,
+          0.06
         ]
       },
       "previous": {
@@ -304,19 +304,19 @@
         "goalsFor": 17,
         "goalsAgainst": 32
       },
-      "strength": -0.04,
-      "spread": 3.05,
+      "strength": -0.03,
+      "spread": 3.08,
       "outlook": {
         "points": 3.2,
         "places": [
           0,
           0,
-          0.001,
+          0.002,
           0.023,
-          0.126,
-          0.243,
-          0.374,
-          0.233
+          0.127,
+          0.241,
+          0.371,
+          0.235
         ]
       },
       "previous": {
@@ -495,11 +495,11 @@
       "opponentId": "BOGA BOGA SINERGIA ORIO ERAGIN",
       "played": false,
       "chance": {
-        "win": 0.745,
+        "win": 0.739,
         "draw": 0.055,
-        "loss": 0.2
+        "loss": 0.206
       },
-      "margin": 4.1
+      "margin": 4
     },
     {
       "group": "Grupo Z",
@@ -514,11 +514,11 @@
       "opponentId": "EIBAR ESKUBALOIA A",
       "played": false,
       "chance": {
-        "win": 0.933,
+        "win": 0.93,
         "draw": 0.02,
-        "loss": 0.047
+        "loss": 0.05
       },
-      "margin": 9.2
+      "margin": 9.1
     },
     {
       "group": "Grupo Z",
@@ -552,11 +552,11 @@
       "opponentId": "BQD BIDAIAK PULPO EK",
       "played": false,
       "chance": {
-        "win": 0.434,
-        "draw": 0.073,
-        "loss": 0.493
+        "win": 0.429,
+        "draw": 0.072,
+        "loss": 0.499
       },
-      "margin": -0.4
+      "margin": -0.5
     },
     {
       "group": "Grupo Z",
@@ -571,11 +571,11 @@
       "opponentId": "ASTIGARRAGAKO MUNDARRO KE",
       "played": false,
       "chance": {
-        "win": 0.809,
-        "draw": 0.043,
-        "loss": 0.148
+        "win": 0.811,
+        "draw": 0.042,
+        "loss": 0.147
       },
-      "margin": 5.6
+      "margin": 5.7
     },
     {
       "group": "Grupo Z",
@@ -590,11 +590,11 @@
       "opponentId": "HERNANI AKOLA E.T.",
       "played": false,
       "chance": {
-        "win": 0.24,
-        "draw": 0.06,
-        "loss": 0.7
+        "win": 0.236,
+        "draw": 0.059,
+        "loss": 0.705
       },
-      "margin": -3.4
+      "margin": -3.5
     }
   ],
   "crossover": {
@@ -605,9 +605,9 @@
     "lost": 0
   },
   "model": {
-    "homeEdge": 1.5,
-    "checked": 87,
-    "correct": 71,
+    "homeEdge": 1.4,
+    "checked": 88,
+    "correct": 72,
     "averageMiss": 4.8
   }
 }
