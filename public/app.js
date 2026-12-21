@@ -109,7 +109,7 @@ function fixtures(data) {
   if (!left.length) return '';
   const wins = left.reduce((s, m) => s + m.chance.win, 0);
   return `<section><h2>${plural(left.length, 'match').replace('matchs', 'matches')} to go</h2>
-    <p class="intro">On these odds, Lana Gorria would win about ${Math.round(wins)} of them.</p>
+    <p class="intro">On these odds, Aloña Mendi Lana Gorria would win about ${Math.round(wins)} of them.</p>
     <p class="key"><span style="--swatch:var(--gorria)">Win</span><span style="--swatch:var(--muted)">Draw</span><span style="--swatch:var(--track)">Loss</span></p>
     <ol class="fixtures">${left.map((m) => `<li>
       <span class="who">${esc(m.opponent)}</span><span class="pct">${pct(m.chance.win)}</span>
@@ -152,7 +152,7 @@ function render(data) {
   const stale = Date.now() - updated > 3 * 864e5;
   const m = data.model;
   const open = new Set([...app.querySelectorAll('details[open] summary')].map((s) => s.textContent));
-  app.innerHTML = `<header><h1>Lana Gorria</h1><p class="standing">${ordinal(us.table.position)} in ${esc(data.group)} with ${plural(us.table.points, 'point')}</p></header>
+  app.innerHTML = `<header><div class="brand"><img class="crest" src="alona-mendi.png" width="210" height="256" alt="Aloña Mendi K.E."><h1>Aloña Mendi Lana Gorria</h1></div><p class="standing">${ordinal(us.table.position)} in ${esc(data.group)} with ${plural(us.table.points, 'point')}</p></header>
     ${court(data)}
     <div class="grid">${table(data)}${fixtures(data)}</div>
     ${run(data)}

@@ -1,8 +1,8 @@
-<img src="public/icon.svg" width="64" height="64" alt="">
+<img src="public/alona-mendi.png" width="52" alt="Aloña Mendi K.E.">
 
-# Lana Gorria
+# Aloña Mendi Lana Gorria
 
-Follows Lana Gorria Aloña Mendi through Grupo Z of the Gipuzkoa girls' infantil Liga A: the table, results, upcoming matches with chances, and how strong each opponent looks.
+Follows Aloña Mendi Lana Gorria through Grupo Z of the Gipuzkoa girls' infantil Liga A: the table, results, upcoming matches with chances, and how strong each opponent looks.
 
 ## Use it
 

@@ -7,7 +7,8 @@ const files = {
   '/': ['index.html', 'text/html; charset=utf-8'],
   '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
   '/style.css': ['style.css', 'text/css; charset=utf-8'],
-  '/icon.svg': ['icon.svg', 'image/svg+xml'],
+  '/alona-mendi.png': ['alona-mendi.png', 'image/png'],
+  '/apple-touch-icon.png': ['apple-touch-icon.png', 'image/png'],
   '/data.json': ['data.json', 'application/json; charset=utf-8'],
 };
 const host = process.env.HOST ?? '127.0.0.1';
